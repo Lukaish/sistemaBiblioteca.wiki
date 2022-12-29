@@ -6,7 +6,7 @@
 
  O sistema de Biblioteca tem por objetivo controlar o cadastro de livros de uma biblioteca, para a venda de livros. Visando isto, o sistema deve permitir que todos os livros cadastrados possam ser vendidos ou mantidos. É possível cadastrar diversos usuários que terão níveis de acesso ao sistema, como também o cadastro de livros, autores, estantes, editoras e funcionários. Ao se cadastrar, o usuário possuirá acesso a diferentes partes do sistema, dependendo do seu nível de acesso.
 
-### **4. Interface gráfica**
+### **2. Interface gráfica**
 
 **-> Navegação**
 
